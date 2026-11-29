@@ -1,11 +1,19 @@
 # STATUS — Coustiq Website
 
-_Zuletzt aktualisiert: 2026-11-04. Vorgänger (bis April 2026): [docs/archive/STATUS-2026-04.md](docs/archive/STATUS-2026-04.md)_
+_Zuletzt aktualisiert: 2026-11-29. Vorgänger (bis April 2026): [docs/archive/STATUS-2026-04.md](docs/archive/STATUS-2026-04.md)_
 
 **Live:** https://coustiq.com — Cloudflare Pages, Deploy bei Push auf `master`.
 **Plan:** [ROADMAP.md](ROADMAP.md) (SEO- & Design-Audit 2026-09)
 
 ## Session-Log
+
+### 2026-11-29 — Schallrechner, Gastro-Messung, Ratgeber Leitfaden, Referenzen, Bildkarten (live seit 2026-11-29, Merges 046e8eb…df75dbf)
+- `/waermepumpe-laermnachweis`: Titel „Schallnachweis & Schallgutachten Wärmepumpe — Wien und NÖ“, Schnellcheck heißt „Schallrechner Wärmepumpe“ (H2, Anker `#schallrechner`, alter `#schnellcheck` bleibt), FAQ „Brauche ich ein Schallgutachten?“; Link von `/schallimmissionsschutz`
+- `/gastronomie#messung`: Messung ab € 1.250,– netto, angerechnet, am Ruhetag, nach ÖNORM EN ISO 3382-2 (seit 29.11. im Bestand)
+- Neue Seite `/leitfaden-schallschutz-haustechnischer-anlagen` (Werte nur aus dem Leitfaden 23.02.2024; 5-dB-Bonus der Fassung 2020 entfallen), Sitemap + Vite-Input
+- `/referenzen`: Pristusek, Fullstack Marketer, Sieveringer Straße, Privatprojekt Esszimmer (Zustimmung 29.11.); alte Karte „Schallschutzeinhausung“ (gleiche Einhausungen, generiertes Bild) entfernt — das Bild bleibt auf anderen Seiten
+- Bildkarten mit weißer Schrift: `.image-caption` in Markengrün #142F30 statt `.glassmorphism` (9 Seiten), Kontrast war im Light Mode zu gering
+- Offen: Referenzen Purple Club, It's Amore (Zustimmung bis 04.12.; It's Amore dann auch auf `/gastronomie`), Head Tyrolia nach Fertigstellung
 
 ### 2026-11-04 — Kampagne „Lärm vom Nachbarn“ + Formular-Herkunft (live seit 2026-11-04)
 - Neue Seite `/laerm-vom-nachbarn` (H1 „Lärm vom Nachbarn? Wir belegen, was Sie hören.“): Anlässe, „erst messen, dann Gutachten“, Ablauf in 4 Schritten, zwei anonymisierte Fälle (P140 Brummton/Pumpe, P141 Musik nachts), Preise ab 1.250 / 1.650 / Gutachten ab 1.450 € netto zusätzlich, FAQ mit FAQPage-Schema
