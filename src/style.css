@@ -68,7 +68,7 @@
     /* Caption on a photo card (white text): dark glass in both themes, the light .glassmorphism
        left white text on 70 % white (contrast issue on /gastronomie, Patrick 29.11.2026). */
     .image-caption {
-        background: rgba(10, 15, 15, 0.62);
+        background: rgba(20, 47, 48, 0.72);   /* brand primary #142F30 (Patrick 29.11.2026) */
         backdrop-filter: blur(10px);
         -webkit-backdrop-filter: blur(10px);
         border: 1px solid rgba(255, 255, 255, 0.08);
