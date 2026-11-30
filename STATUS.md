@@ -1,11 +1,14 @@
 # STATUS — Coustiq Website
 
-_Zuletzt aktualisiert: 2026-11-29. Vorgänger (bis April 2026): [docs/archive/STATUS-2026-04.md](docs/archive/STATUS-2026-04.md)_
+_Zuletzt aktualisiert: 2026-11-30. Vorgänger (bis April 2026): [docs/archive/STATUS-2026-04.md](docs/archive/STATUS-2026-04.md)_
 
 **Live:** https://coustiq.com — Cloudflare Pages, Deploy bei Push auf `master`.
 **Plan:** [ROADMAP.md](ROADMAP.md) (SEO- & Design-Audit 2026-09)
 
 ## Session-Log
+
+### 2026-11-30 — Gutachtenpreis Wärmepumpe (Branch `website/gutachten-preis-1450`)
+- `/waermepumpe-laermnachweis`: Kachel „Gutachten“ ab € 1.450,– statt 1.650,– netto (Patrick 30.11.: Partnerpreis GUSTING 1.100 € + ~30 %; gleich wie das Gutachten auf `/laerm-vom-nachbarn`). Stufen 390 / 990 bleiben.
 
 ### 2026-11-29 — Schallrechner, Gastro-Messung, Ratgeber Leitfaden, Referenzen, Bildkarten (live seit 2026-11-29, Merges 046e8eb…df75dbf)
 - `/waermepumpe-laermnachweis`: Titel „Schallnachweis & Schallgutachten Wärmepumpe — Wien und NÖ“, Schnellcheck heißt „Schallrechner Wärmepumpe“ (H2, Anker `#schallrechner`, alter `#schnellcheck` bleibt), FAQ „Brauche ich ein Schallgutachten?“; Link von `/schallimmissionsschutz`
